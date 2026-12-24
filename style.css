@@ -1,0 +1,48 @@
+/* So sánh em và rem : tương đối */
+html {
+    font-size: 20px;
+}
+
+body {
+    font-size: 10px;
+}
+
+#parent {
+    width: 500px;
+    height: 500px;
+    background-color: aqua;
+    font-size: 5px;
+    /* display: none; */
+    position: relative;
+}
+
+#children {
+    width: 50%;
+    height: 50%;
+    background-color: burlywood;
+    color: red;
+    z-index: 100;
+    font-size: 5rem;
+    /* 5 lần kích thước của thẻ cha gần nhất có thuộc tính fontsize html : 16px */
+}
+
+
+/* %, vh, vw */
+
+#children1 {
+    width: 100px;
+    height: 100px;
+    background-color: brown;
+    position: absolute;
+    top: 0;
+    z-index: 1;
+}
+
+#children2 {
+    width: 100px;
+    height: 100px;
+    background-color: blueviolet;
+    position: absolute;
+    top: 0;
+    z-index: 100;
+}

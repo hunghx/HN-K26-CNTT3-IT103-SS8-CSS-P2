@@ -1,0 +1,19 @@
+/* 
+Box-Model là 1 mô hình biểu diễn cấu trúc thành phần của 1 phần tử khi hiển thị
+- Margin : Lề
+- Border : Viền
+- Padding : Bộ đệm
+- Content : Nội dung
+
+*/
+
+#children{
+    box-sizing: border-box;
+    /* mặc định top, right, bottom, left = 10px */
+    margin: 10px 20px 30px 0px; 
+    padding: 10px;
+    border: 5px dashed black
+}
+
+
+/*  Box-sizing */
